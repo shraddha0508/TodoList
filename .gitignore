@@ -1,0 +1,10 @@
+﻿bin/
+obj/
+out/
+*.user
+*.suo
+*.vscode/
+*.vs/
+*.log
+appsettings.*.local.json
+appsettings.Development.json
